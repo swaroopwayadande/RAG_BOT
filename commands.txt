@@ -1,0 +1,10 @@
+python -m venv myenv
+myenv\Scripts\activate
+pip install -r requirements.txt
+python index_pdf.py
+python proactive_bot.py
+
+
+
+
+Ollama installed and ollama pull llama3.2:3b done.
